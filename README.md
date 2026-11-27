@@ -18,96 +18,141 @@
   <img src="docs/media/ui_chat.png?v=20261127" alt="Kysen Translator — Chat settings, writing modes and conversation styles" width="720" />
 </p>
 
-**Write in your language. Read in your language. Keep playing.**
+Play with anyone, regardless of the language they speak.
 
-Kysen Translator is a Windows communication tool for multilingual gaming. Translate outgoing messages directly into the language you want to speak, read unfamiliar chat through an on-screen overlay, and generate context-aware reply suggestions — without switching to a separate translator.
+Kysen Translator is a Windows application built for gamers who play on international servers. Translate your messages directly into game chat, understand what other players are saying and reply in their language without leaving the game.
 
 <p align="center">
-  <a href="#features">Features</a> · <a href="#quick-start">Quick start</a> · <a href="#game-profiles">Game profiles</a> · <a href="#plans">Plans</a> · <a href="#download">Download</a> · <a href="#support">Support</a>
+  <a href="#features">Features</a> · <a href="#basic-or-ai">Basic &amp; AI</a> · <a href="#getting-started">Getting started</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#game-profiles">Game profiles</a> · <a href="#plans--pricing">Plans</a> · <a href="#download--updates">Download</a> · <a href="#community--support">Support</a>
 </p>
 
 ---
 
 ## Features
 
-| Feature | Shortcut | What it does |
-| :--- | :--- | :--- |
-| **Chat Translate** | **F5** (default) | Type in your language, press Enter, and Kysen translates and sends your message to the target chat. |
-| **Screen Translate** | **F6** (default) | Select an area of your screen to read its text in your chosen translation language. |
-| **Smart Reply** | Custom (e.g. F7) | Generate context-aware reply suggestions from a selected conversation using AI. |
+### Chat Translate
 
-Shortcuts are customizable. F5 and F6 are assigned by default on new installations; Smart Reply and window visibility shortcuts can be assigned in Settings.
+Write a message in your own language and Kysen sends it to the game chat in your selected language. No copying, pasting or switching between applications.
 
-### Two translation modes
+### Screen Translate
 
-| | Basic | AI |
-| :--- | :--- | :--- |
-| Chat and screen translation | Included | Included |
-| Languages | 5 | 31 |
-| Context-aware phrasing and conversation styles | — | Included |
-| Smart Reply | — | Included |
-| Usage | Free, unlimited | Credit-based |
+Select an area of your screen to translate foreign chat messages and other on-screen text. Translations appear in an overlay.
 
-**Basic** supports English, Turkish, Spanish, French and German in any supported source-to-target combination. It does not consume AI credits.
+### Smart Reply
 
-**AI** is designed for natural communication, with support for slang, context, writing modes and conversation styles across 31 languages.
+Select a conversation and receive AI-generated reply suggestions based on what other players are saying.
 
-### Make every message sound like you
+### Voice
 
-- **Writing modes:** Choose **Like a native** for natural everyday phrasing or **Like a learner** for a simpler, learner-style voice.
-- **Conversation styles:** Casual, Smooth, Sharp, Savage, Vintage and Fake — choose how your message is expressed, not just which language it is translated into.
-- **Script options:** Switch between original writing systems and Latin transliteration where supported.
-- **Independent language settings:** Choose your outgoing chat language separately from the language used to read on-screen translations.
+Kysen's voice features include multilingual voice translation and personalized voice cloning. Check the latest patch notes for current availability.
 
-**Example:** Write a message in English, send it in Spanish, and translate incoming Spanish chat back into English. Your interface language does not determine your translation direction.
+### Make It Sound Like You
 
-> **Voice features:** Voice translation and voice cloning are temporarily under maintenance and are not currently available.
+Choose how your translated messages sound.
 
-## Quick start
+- **Native:** Natural expressions and everyday language.
+- **Learner:** Simpler and more approachable sentences.
 
-1. Download the latest Windows installer from [GitHub Releases](https://github.com/kysenz/kysen-translator/releases/latest) or [kysenai.com](https://kysenai.com).
-2. Install Kysen and sign in.
-3. Select a game profile, your outgoing language and Basic or AI mode. Configure your screen translation language separately.
-4. Press **F5**, type a message, and press Enter to translate and send it.
-5. Press **F6** and select an area of your screen to translate incoming messages.
-6. To use Smart Reply, switch to AI mode and assign a shortcut in Settings (for example, **F7**).
+You can also choose from six conversation styles:
 
-## Game profiles
+| Style | Description |
+|---|---|
+| Casual | Relaxed and conversational |
+| Smooth | Friendly and charming |
+| Sharp | Direct and confident |
+| Savage | Sarcastic and provocative |
+| Vintage | Old-fashioned expressions |
+| Fake | Deliberately unnatural and absurd |
 
-Kysen includes **19 selectable profiles**: 18 game-specific profiles and a general-purpose **Chat** profile.
+Supported languages also offer transliteration, allowing you to write using Latin characters instead of their original writing systems.
 
-AION 2 · Apex Legends · Counter-Strike 2 · Destiny 2 · Dota 2 · Fortnite · GTA Online · League of Legends · Minecraft · Overwatch 2 · PUBG · Rainbow Six Siege · Roblox · Valorant · VRChat · Warzone · World of Warcraft · Xero
+## Basic or AI?
 
-The general-purpose Chat profile can also be used with compatible desktop chat applications outside games. Game profiles adapt chat handling to the selected game. Compatibility may vary with game settings and input behavior.
+| Feature | Basic | AI |
+|---|---|---|
+| Supported languages | 5 | 31 |
+| Chat Translate | ✓ | ✓ |
+| Screen Translate | ✓ | ✓ |
+| Smart Reply | Not included | ✓ |
+| Native and Learner modes | Not included | ✓ |
+| Conversation styles | Not included | ✓ |
+| Usage | Unlimited | Credit-based |
 
-## Plans
+**Basic** is completely free and unlimited. Translate between English, Turkish, Spanish, French and German in any direction.
 
-Start with unlimited Basic translation and a free AI credit allowance. Upgrade only when you need more AI usage.
+**AI** is designed for more natural conversations, with support for slang, gaming terminology, context and different writing styles.
+
+## Getting Started
+
+1. Download and install Kysen Translator.
+2. Create an account or sign in.
+3. Select your game profile.
+4. Choose your outgoing message language and screen translation language.
+5. You're ready to play.
+
+## Keyboard Shortcuts
+
+| Action | Default shortcut |
+|---|---|
+| Chat Translate | F5 |
+| Screen Translate | F6 |
+| Smart Reply | Custom assignment |
+| Toggle application window | Custom assignment |
+
+All shortcuts can be customized in Settings. You're not limited to the default keys.
+
+## Game Profiles
+
+Kysen includes 18 game-specific profiles and a general-purpose Chat profile.
+
+| | | |
+|---|---|---|
+| AION 2 | Apex Legends | Counter-Strike 2 |
+| Destiny 2 | Dota 2 | Fortnite |
+| GTA Online | League of Legends | Minecraft |
+| Overwatch 2 | PUBG | Rainbow Six Siege |
+| Roblox | Valorant | VRChat |
+| Warzone | World of Warcraft | Xero |
+
+Each game profile provides settings tailored to its chat system.
+
+Want to use Kysen outside of gaming? The general Chat profile works with compatible desktop applications as well.
+
+## Plans & Pricing
+
+You don't need to pay to use Kysen. Basic translation is always free, and every free account receives AI credits every 24 hours.
 
 | | Free | Weekly | Monthly |
-| :--- | :---: | :---: | :---: |
+|---|---|---|---|
 | Basic translation | Unlimited | Unlimited | Unlimited |
-| AI credits | 50 / 24 hours | 3,000 / 7 days | 10,000 / 30 days |
+| AI credits | 50 every 24 hours | 3,000 total | 10,000 total |
+| Plan duration | Permanent | 7 days | 30 days |
 | Price | Free | €4.99 | €11.99 |
 
-- AI Chat Translate and Screen Translate use credits based on the length of the text.
-- Smart Reply generation costs **1 AI credit**.
-- Paid packages are one-time purchases, not automatically recurring subscriptions. Credits are available for the package duration and unused credits do not roll over.
+- Free AI credits renew every 24 hours.
+- Weekly and Monthly packages are one-time purchases.
+- There are no automatic payments or recurring subscriptions.
+- Unused AI credits do not roll over.
+- Running out of AI credits does not prevent you from using Basic translation.
 
-Manage your plan at [kysenai.com](https://kysenai.com).
+AI translation costs depend on the length of the text. Smart Reply costs one credit per generation.
 
-## Download
+## Download & Updates
 
-**Latest release: [v5.2](https://github.com/kysenz/kysen-translator/releases/tag/v5.2)**
+- [Official Website](https://kysenai.com)
+- [Download Kysen Translator](https://github.com/kysenz/kysen-translator/releases/latest)
+- [Patch Notes](https://github.com/kysenz/kysen-translator/releases)
 
-[Download the Windows installer](https://github.com/kysenz/kysen-translator/releases/latest) · [What's new in v5.2](https://github.com/kysenz/kysen-translator/releases/tag/v5.2)
+Check the latest patch notes for feature availability, improvements and fixes.
 
-The release page includes the Windows installer and a SHA-256 checksum file for verification.
+## Community & Support
 
-## Support
+Have a question, found a bug or want to suggest a feature?
 
-Need help, found a bug, or want to share feedback? Join the [Kysen Discord](https://discord.gg/bW6s4E6Ywf). For updates, see [GitHub Releases](https://github.com/kysenz/kysen-translator/releases). For security concerns, see the [security policy](SECURITY.md).
+Join our [Discord community](https://discord.gg/bW6s4E6Ywf) and help us improve Kysen.
 
 ---
 
-<p align="center"><sub>Kysen Translator · Windows · Proprietary software. All rights reserved.<br>This repository distributes the compiled application; it is not the source-code repository.</sub></p>
+<p align="center"><b>KYSEN | Speak without borders.</b></p>
+
+<p align="center"><sub>© 2026 Kysen Translator. All rights reserved.<br>Kysen Translator is proprietary software. This repository is used for application distribution and release announcements.</sub></p>
