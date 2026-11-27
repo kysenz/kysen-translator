@@ -15,188 +15,69 @@
 <p align="center"><b>Speak without borders.</b></p>
 
 <p align="center">
-  <img src="docs/media/ui_chat.png?v=20260912a" alt="Kysen Translator, Chat tab" width="720" />
+  <img src="docs/media/ui_chat.png?v=20261127" alt="Kysen Translator — Chat settings, writing modes and conversation styles" width="720" />
 </p>
 
----
-
-Kysen is a Windows app for players communicating across different languages. It translates your messages, reads on-screen chat, and helps you communicate by voice without leaving the game.
+Kysen Translator is a Windows app for multilingual gaming. Write messages in your own language, read foreign chat on your screen, and get suggested replies without switching to a separate translator.
 
 <p align="center">
-  <a href="#features">Features</a> •
-  <a href="#quick-start">Quick Start</a> •
-  <a href="#plans">Plans</a> •
-  <a href="#support">Support</a>
+  <a href="#features">Features</a> · <a href="#quick-start">Quick start</a> · <a href="#game-profiles">Game profiles</a> · <a href="#plans">Plans</a> · <a href="#support">Support</a>
 </p>
-
----
-
-## Get Kysen
-
-**Download:** [Website](https://kysenai.com) · [Latest build](https://github.com/kysenz/kysen-translator/releases/latest)
-
----
-
-## Why use it
-
-- Stay in the game. Open the Kysen chatbox with your shortcut, type in your language, press Enter, and Kysen translates and sends the message for you.
-- Understand foreign chat. Capture on-screen messages and read them in your language without alt-tabbing or copy-pasting.
-- Communicate by voice. Speak in your own language and use Kysen to carry the conversation across languages.
-- Get answers when you do not know what to say. Smart Reply can suggest context-aware responses, including answers to technical, programming, math, and general knowledge questions.
-- Styles change more than tone. Casual, Charm and Professional change how you come across. Troll can use deliberately unusual or historical forms of a language, while Fake can produce believable non-native phrasing.
-- Keep the way players actually talk. AI translation can account for slang, tone, conversation context and game terminology instead of treating every message like textbook text.
-- Make it yours. Shortcuts, writing behavior, preserved words and other communication settings can be adjusted to fit how you play.
-
----
-
-## Quick start
-
-1. Download Kysen from [kysenai.com](https://kysenai.com)
-2. Install and sign in
-3. Choose your game and target language
-4. Press your message translation shortcut (F5 by default)
-5. Type your message in the Kysen chatbox and press Enter
-
-**Default hotkeys (customizable)**
-
-You can change these in the app.
-
-| Key | Action |
-|:----|:-------|
-| **F5** | Open message translation chatbox |
-| **F6** | Capture and translate on-screen text |
-| **F1** | Hold to talk (voice) |
-| **F9** | Show or hide the window |
 
 ---
 
 ## Features
 
-Click any feature to expand.
+| Shortcut | Feature | What it does |
+| :--- | :--- | :--- |
+| **F5** | Chat Translate | Translate your outgoing message and send it to the selected chat. |
+| **F6** | Screen Translate | Select on-screen text and read its translation in an overlay. |
+| **F7** | Smart Reply | Generate suggested replies based on the selected conversation. |
 
-<details>
-<summary><b>Text chat translation</b> · Write in your language, send in theirs</summary>
+Shortcuts can be customized in the app.
 
-<br>
+### Basic and AI
 
-Press your message translation shortcut, type in the Kysen chatbox in your language, and press Enter. Kysen opens the game chat, translates, and sends. No alt-tab translator.
+- **Basic:** Free, unlimited text and screen translation between English, Turkish, Spanish, French and German.
+- **AI:** Context-aware translation across 31 languages, with support for natural phrasing, slang, writing modes and conversation styles. AI requests use credits.
+- **Writing modes:** Like a native or like a learner. Choose the writing style that suits how you want to communicate.
+- **Conversation styles:** Casual, Smooth, Sharp, Savage, Vintage and Fake. Styles change how a message is expressed.
+- **Script options:** For supported languages, use the original writing system or Latin transliteration when needed.
 
-</details>
+Voice translation and voice cloning are temporarily under maintenance.
 
-<details>
-<summary><b>Screen capture</b> · Read and translate on-screen chat without alt-tabbing</summary>
+## Quick start
 
-<br>
+1. Download the Windows installer from the [Releases page](https://github.com/kysenz/kysen-translator/releases) or [official website](https://kysenai.com).
+2. Install Kysen and sign in.
+3. Choose a game profile and your outgoing language.
+4. Press **F5**, type your message and press Enter.
+5. Use **F6** to translate on-screen chat or **F7** for reply suggestions.
 
-Select a region of the screen. Kysen reads the text there and shows you a translation, useful when the other side is typing in a language you don't know.
+## Game profiles
 
-</details>
+Kysen includes 19 selectable profiles, including a general-purpose Chat profile:
 
-<details>
-<summary><b>Voice chat</b> · Hear them in your language, speak so they hear you in theirs</summary>
+AION 2 · Apex Legends · Chat · Counter-Strike 2 · Destiny 2 · Dota 2 · Fortnite · GTA Online · League of Legends · Minecraft · Overwatch 2 · PUBG · Rainbow Six Siege · Roblox · Valorant · VRChat · Warzone · World of Warcraft · Xero
 
-<br>
-
-Built for voice lobbies (Valorant, CS, Discord parties, and similar). Kysen listens to the other side and translates what they say into your language, and when you talk it translates your mic so teammates hear you in their language and still sound like you instead of a robot.
-
-</details>
-
-<details>
-<summary><b>Chat styles</b> · Pick a personality for every message, not just a translation</summary>
-
-<br>
-
-This is the feature people end up loving the most. Kysen doesn't only change the language, it changes the vibe.
-
-- **Casual** talks like a real player, not a textbook.
-- **Charm** is smooth, flirty, and confident.
-- **Professional** stays clean and respectful.
-- **Toxic** brings the heat (use responsibly).
-- **Troll** is chaotic, made for the memes.
-- **Fake** is the odd one out: it writes text that *looks* like the target language but isn't real words at all. It sounds right at a glance, yet it's nonsense built to feel native.
-
-Same words, completely different energy, in any of the 32 supported languages.
-
-</details>
-
-<details>
-<summary><b>Writing mode</b> · Sound like a native, or like someone still learning</summary>
-
-<br>
-
-- **Like a native** uses full grammar and everyday rhythm, as if you grew up speaking that language.
-- **Like a learner** is softer and easier, closer to a strong student than a local.
-
-Pick the vibe that fits who you want to sound like in chat.
-
-</details>
-
-<details>
-<summary><b>Latin / Original script</b> · Use transliteration when the original writing system isn't practical in-game</summary>
-
-<br>
-
-Some games break on Cyrillic, Arabic, Kanji, and similar scripts. When that happens, switch to **Latin letters** so chat stays readable in-game.
-
-If the game supports the real writing system, use **Real alphabet** instead and keep the authentic script.
-
-</details>
-
-<details>
-<summary><b>32 languages</b> · Tuned for natural in-game chat, not textbook phrasing</summary>
-
-<br>
-
-Translations are built for how people actually talk in games: short, fast, and natural, not stiff classroom language.
-
-</details>
-
-<details>
-<summary><b>Smart Reply</b> · Context-aware reply suggestions when you're not sure what to say</summary>
-
-<br>
-
-When chat is moving fast, Smart Reply suggests answers that fit the conversation so you can respond without freezing up.
-
-</details>
-
-<details>
-<summary><b>In-game flow</b> · Translate and send messages without alt-tabbing or copy-pasting</summary>
-
-<br>
-
-Hotkeys and overlays keep you in the match. Translate, send, and keep playing without breaking focus.
-
-</details>
-
----
+Game profiles adapt chat handling to the selected game. Compatibility may depend on game settings and input behavior.
 
 ## Plans
 
-Start free and upgrade only when you need more.
+| | Free | Weekly | Monthly |
+| :--- | :---: | :---: | :---: |
+| Basic translation | Unlimited | Unlimited | Unlimited |
+| AI credits | 50 / 24 hours | 3,000 / 7 days | 10,000 / 30 days |
+| Price | Free | €4.99 | €11.99 |
 
-Basic translation stays free. Paid plans unlock voice translation, higher AI limits, and additional voice features.
+Paid packages are one-time purchases, not automatically recurring subscriptions. Paid AI credits are available for the package duration and unused credits do not roll over. AI Chat Translate and Screen Translate costs depend on text length; Smart Reply generation uses one credit.
 
-Manage your plan on the [Website](https://kysenai.com).
-
----
+See [kysenai.com](https://kysenai.com) for plan management.
 
 ## Support
 
-Need help, found a bug, or just want updates?
-
-Join our [Discord](https://discord.gg/bW6s4E6Ywf). That's the fastest place to get support.
+Found a bug or need help? Join the [Kysen Discord](https://discord.gg/bW6s4E6Ywf). For new versions, see [GitHub Releases](https://github.com/kysenz/kysen-translator/releases).
 
 ---
 
-## About
-
-Kysen Translator is built and maintained by the Kysen team.
-
-Proprietary software. All rights reserved. Distributed as a compiled Windows app; this repository is a product page, not the source code.
-
-[Website](https://kysenai.com) · [Discord](https://discord.gg/bW6s4E6Ywf)
-
----
-
-<p align="center"><i>Kysen Translator · Windows</i></p>
+<p align="center"><sub>Kysen Translator · Windows · Proprietary software. All rights reserved.<br>This repository distributes the compiled application; it is not the source-code repository.</sub></p>
